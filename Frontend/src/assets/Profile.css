@@ -1,0 +1,116 @@
+.profile-section {
+    padding: 1rem 0;
+}
+
+.ava-img {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.ava-img img {
+    width: 20%;
+    border-radius: 100%;
+}
+
+.bio-profile {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 0 0 3rem;
+}
+
+.bio-profile h1 {
+    width: 100%;
+    font-size: 1.3rem;
+    margin: 0;
+    text-align: center;
+}
+
+.bio-profile p {
+    width: 100%;
+    font-size: .8rem;
+    margin: 0;
+    text-align: center;
+}
+
+.cal-section {
+    background-color: rgb(27, 1, 82);
+    display: flex;
+    color: white;
+    flex-wrap: wrap;
+    padding: 1rem 1rem 1.5rem;
+    border-radius: .5rem;
+}
+
+.cal-section h3 {
+    font-size: 1rem;
+    margin: 0;
+    padding: .5rem .5rem 1rem;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cal-section .cal {
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+    gap: 1rem;
+}
+
+.cal-section .cal .day {
+    text-align: center;
+    background-color: white;
+    padding: .3rem .5rem;
+    border-radius: .5rem;
+    color: rgb(27, 1, 82);
+}
+
+.cal-section .cal .day .date {
+    background-color: rgb(27, 1, 82);
+    color: white;
+    border-radius: .5rem;
+    padding: .3rem .5rem;
+}
+
+.jadwal {
+    padding: 1rem;
+}
+
+.jadwal h1 {
+    font-size: 1rem;
+}
+
+.jadwal .jwl {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.jadwal .jwl .sch {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.jadwal .jwl .sch .kotak {
+    width: 18%;
+    border-radius: .3rem;
+    height: 100%;
+}
+
+.jadwal .jwl .sch .main-sch p {
+    padding: 0;
+    margin: 0;
+}
+
+.img-sc {
+    width: 100%;
+}
+
+.img-sc img {
+    width: 100%;
+    border-radius: .3rem;
+}

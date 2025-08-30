@@ -1,0 +1,67 @@
+.main-section .carousel {
+    background: linear-gradient(150deg, rgb(118, 0, 192) 2%, rgb(0, 135, 188) 100%);
+    color: white;
+    border-radius: .3rem;
+    padding: 1.5rem 2rem;
+    display: flex;
+}
+
+.carousel .main {
+    width: 70%;
+}
+
+.carousel .main span {
+    font-size: .8rem;
+    color: gold;
+    font-weight: 500;
+}
+
+.carousel .main h2 {
+    font-size: 1.4rem;
+}
+
+.carousel .main p {
+    font-size: .7rem;
+    line-height: 1rem;
+    margin: 0;
+}
+
+.carousel .main .foot {
+    margin: 2rem 0 0;
+    display: flex;
+    gap: 2rem;
+    align-items: end;
+    height: auto;
+}
+
+.carousel .cta {
+    width: 30%;
+    display: flex;
+    align-items: end;
+}
+
+.carousel .cta a {
+    background-color: white;
+    padding: .5rem 1rem;
+    border-radius: .3rem;
+    text-decoration: none;
+    color: rgb(27, 1, 82);
+    font-weight: 500;
+}
+
+.carousel .cta a:hover {
+    background-color: rgb(221, 221, 221);
+}
+
+.modul-wrap .main-modul {
+    display: flex;
+    gap: 2rem;
+}
+
+.modul-wrap .main-modul ul {
+    padding: 0;
+}
+
+.modul-wrap .main-modul ul li {
+    list-style-type: none;
+}

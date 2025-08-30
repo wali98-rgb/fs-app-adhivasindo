@@ -1,0 +1,46 @@
+.navbar-section {
+    width: 100%;
+    padding: 1rem 2rem;
+}
+
+.navbar-section .logo-img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 10%;
+}
+
+.navbar-section .logo-img img {
+    width: 100%;
+    object-fit: contain;
+}
+
+.navbar-section .nav-title {
+    width: 40%;
+}
+
+.navbar-section .nav-title h1 {
+    font-size: 1rem;
+    margin: 0;
+}
+
+.navbar-section form {
+    width: 30%;
+    padding: 0;
+}
+
+.navbar-section form input {
+    border-radius: .3rem;
+    color: black;
+    border-bottom: none;
+    font-size: .8rem;
+    border: 1px solid silver;
+}
+
+.navbar-section .notif {
+    width: 5%;
+}
+
+.navbar-section .mail {
+    width: 5%;
+}

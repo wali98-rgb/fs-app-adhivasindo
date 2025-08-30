@@ -1,0 +1,67 @@
+.sidebar-section {
+    width: 25%;
+    background-color: rgb(27, 1, 82);
+    padding: 3rem 1.5rem;
+    border-radius: 0 1rem 1rem 0;
+    min-height: auto;
+}
+
+.sidebar-section ul {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding: 0;
+}
+
+.sidebar-section ul h1 {
+    font-size: 1rem;
+}
+
+.sidebar-section ul li {
+    list-style-type: none;
+    width: 100%;
+}
+
+.sidebar-section ul li .link-sb {
+    background-color: none;
+    color: rgb(123, 117, 135);
+    padding: .5rem 1rem;
+    border-radius: .5rem;
+    font-weight: 500;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+.sidebar-section ul li button {
+    border: none;
+    width: 100%;
+    margin: 3rem 0 0;
+    background: none;
+    font-weight: 500;
+    text-align: left;
+    padding: .5rem 1rem;
+    border-radius: .5rem;
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+.sidebar-section ul li button:hover {
+    background-color: rgb(165, 0, 0);
+    color: white;
+}
+
+.sidebar-section ul li .link-sb:hover {
+    background-color: white;
+    color: rgb(27, 1, 82);
+}
+
+.sidebar-section ul li .link-pr {
+    color: white;
+}
+
+.sidebar-section ul li .link-pr:hover {
+    color: rgb(27, 1, 82);
+}
